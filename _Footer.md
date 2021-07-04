@@ -1,0 +1,1 @@
+Images could be taken from templates being used, may or may not come with pyminecontrol.
